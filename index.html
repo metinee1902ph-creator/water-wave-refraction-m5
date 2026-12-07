@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#082b3b">
+<title>ห้องทดลองคลื่นน้ำ | การหักเหของคลื่น ม.5</title>
+<style>
+:root{--ink:#102a3a;--muted:#607786;--line:#d7e4e9;--paper:#f4f8fa;--white:#fff;--navy:#092c3c;--blue:#0e7895;--aqua:#16b7c9;--mint:#d9f4ef;--sand:#f4e7c8;--gold:#e9ad48;--shadow:0 14px 38px rgba(12,49,65,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.55}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1220px;margin:auto;padding:22px 22px 48px}.hero{background:linear-gradient(125deg,#082b3b,#0a5369 70%,#0c8192);color:#fff;border-radius:24px;padding:26px 30px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:-70px;top:-170px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9fe8e8;font-weight:800}.hero h1{font-size:clamp(25px,4vw,39px);line-height:1.2;margin:7px 0 8px}.hero p{margin:0;color:#d6edf0;max-width:760px}.hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.1);border-radius:99px;padding:5px 11px;font-size:12px;color:#eaffff}.section{margin-top:20px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}.section-head h2{font-size:20px;margin:0}.section-head p{margin:0;color:var(--muted);font-size:13px}.intro-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:12px}.info-card,.panel,.control-card,.data-card{background:var(--white);border:1px solid var(--line);border-radius:17px;box-shadow:0 4px 16px rgba(13,54,70,.035)}.info-card{padding:16px}.info-card h3{font-size:15px;margin:0 0 7px;display:flex;gap:8px;align-items:center}.info-card p,.info-card li{font-size:13px;color:#49616e}.info-card p{margin:0}.info-card ol,.info-card ul{margin:5px 0 0;padding-left:19px}.lab{display:grid;grid-template-columns: minmax(0,1.65fr) minmax(290px,.8fr);gap:14px;align-items:start}.panel{padding:15px}.panel-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.panel-top h3{margin:0;font-size:16px}.live{font-size:11px;font-weight:800;color:#0a7a67;background:#e4f7f1;border-radius:99px;padding:5px 9px}.modebar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.mode-btn,.action-btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:8px 12px;font-weight:700;font-size:13px}.mode-btn.active{background:var(--navy);border-color:var(--navy);color:white}.simcanvas{width:100%;display:block;background:#eaf5f7;border-radius:13px;border:1px solid #d4e5e9;touch-action:pan-y}.canvas-caption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--muted);padding:7px 3px 0}.legend{display:flex;gap:13px;flex-wrap:wrap}.legend span{display:inline-flex;align-items:center;gap:5px}.dot{width:9px;height:9px;border-radius:50%;display:inline-block}.control-stack{display:grid;gap:12px}.control-card{padding:14px}.control-card h3{margin:0 0 10px;font-size:15px}.control-row{margin:12px 0}.control-label{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;margin-bottom:5px}.control-label output{color:#087e96;font-variant-numeric:tabular-nums}.range{width:100%;accent-color:#0b8ca4}.hint{font-size:11px;color:var(--muted);margin-top:3px}.btnrow{display:flex;gap:7px;flex-wrap:wrap}.action-btn.primary{background:#087b95;color:#fff;border-color:#087b95}.action-btn.soft{background:#e9f6f7;border-color:#d4edef;color:#07586b}.action-btn:disabled{opacity:.45;cursor:not-allowed}.metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.metric{background:#f5fafb;border:1px solid #e0ecef;border-radius:11px;padding:10px}.metric .k{font-size:11px;color:var(--muted)}.metric .v{font-size:19px;font-weight:850;color:#0b5368;font-variant-numeric:tabular-nums}.metric .u{font-size:10px;color:var(--muted)}.formula{font-size:12px;color:#4f6672;background:#f8fbfc;border:1px dashed #cddfe4;padding:10px;border-radius:10px;margin-top:9px}.sidegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}.sidebox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px}.sidebox h4{margin:0 0 7px;font-size:13px}.sidebox canvas{width:100%;display:block;border-radius:9px;background:#f2f8f9}.sidebox p{font-size:11px;color:var(--muted);margin:7px 0 0}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px}table{border-collapse:collapse;width:100%;min-width:780px;background:#fff;font-size:12px}th,td{border-bottom:1px solid #e2ebee;border-right:1px solid #e2ebee;padding:9px 8px;text-align:center;vertical-align:middle}th{background:#edf6f7;color:#234554;font-weight:800}td:last-child,th:last-child{border-right:0}tr:last-child td{border-bottom:0}.table-input{width:100%;min-width:82px;border:1px solid #d6e3e7;border-radius:7px;padding:6px;background:#fff;color:var(--ink);font-size:12px}.table-input:focus,textarea:focus{outline:2px solid #8bd8df;border-color:#168ba0}.savebar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.statusline{font-size:12px;color:#607786;align-self:center}.summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.summary-card{padding:15px;background:#fff;border:1px solid var(--line);border-radius:14px}.summary-card h3{font-size:14px;margin:0 0 8px}.summary-card p{font-size:13px;color:#49616e;margin:0}.summary-card strong{color:#0b6278}.question{margin-top:12px;padding:15px;background:#f1faf9;border:1px solid #cfe9e4;border-radius:14px}.question h3{font-size:14px;margin:0 0 7px}.question textarea{width:100%;min-height:82px;border:1px solid #cfe0e4;border-radius:10px;padding:10px;resize:vertical;background:white;font-size:13px}.footer{text-align:center;color:#7b909a;font-size:11px;padding-top:22px}.small-note{font-size:11px;color:var(--muted)}.hidden{display:none!important}
+@media(max-width:900px){.intro-grid{grid-template-columns:1fr 1fr}.intro-grid .info-card:first-child{grid-column:1/-1}.lab{grid-template-columns:1fr}.control-stack{grid-template-columns:1fr 1fr}.control-stack .control-card:last-child{grid-column:1/-1}}
+@media(max-width:620px){.wrap{padding:12px 11px 30px}.hero{padding:20px;border-radius:18px}.intro-grid,.sidegrid,.summary-grid,.control-stack{grid-template-columns:1fr}.intro-grid .info-card:first-child,.control-stack .control-card:last-child{grid-column:auto}.section-head{display:block}.section-head p{margin-top:4px}.panel{padding:10px}.metrics{grid-template-columns:repeat(2,1fr)}.canvas-caption{font-size:10px}}
+@media print{body{background:white}.hero{background:#0b3a4c!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.control-stack button,.modebar,.savebar{display:none!important}.wrap{max-width:none;padding:0}.panel,.info-card{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="eyebrow">Physics Lab • M.5 • Wave phenomena</div>
+  <h1>ห้องทดลองคลื่นน้ำ<br>การหักเหของคลื่น</h1>
+  <p>จำลองการเคลื่อนที่ของคลื่นน้ำจากบริเวณน้ำลึกเข้าสู่บริเวณน้ำตื้น สังเกตความยาวคลื่น ความเร็ว และทิศทางของคลื่น ก่อนบันทึกผลตามใบกิจกรรมที่ 3</p>
+  <div class="hero-tags"><span class="tag">กิจกรรมที่ 3</span><span class="tag">คลื่นน้ำ</span><span class="tag">น้ำลึก → น้ำตื้น</span><span class="tag">ไม่ต้องเข้าสู่ระบบ</span></div>
+</header>
+
+<section class="section intro-grid">
+  <article class="info-card"><h3>🎯 จุดประสงค์</h3><p>สังเกตและอธิบายการหักเหของคลื่นผิวน้ำ เมื่อคลื่นเคลื่อนที่ผ่านรอยต่อระหว่างบริเวณน้ำลึกและน้ำตื้น โดยเปรียบเทียบความยาวคลื่นและทิศทางการเคลื่อนที่ของคลื่น</p></article>
+  <article class="info-card"><h3>🧰 วัสดุและอุปกรณ์</h3><ul><li>ชุดถาดคลื่น 1 ชุด</li><li>แผ่นกระจก 1 แผ่น</li><li>น้ำและแหล่งกำเนิดคลื่นหน้าตรง</li><li>แหล่งกำเนิดแสงและฉากรับภาพ</li><li>ไม้บรรทัดและโปรแทรกเตอร์</li></ul></article>
+  <article class="info-card"><h3>📝 วิธีทำกิจกรรม</h3><ol><li>เตรียมถาดคลื่น เติมน้ำให้มีความลึกเหมาะสม</li><li>วางแผ่นกระจกใต้น้ำให้เกิดบริเวณน้ำตื้น</li><li>ทดลองกรณีขอบกระจกขนานกับแนวหน้าคลื่น</li><li>เอียงแผ่นกระจก แล้วสังเกตการเปลี่ยนทิศทาง</li><li>เปรียบเทียบและบันทึกผลทั้งสองกรณี</li></ol></article>
+</section>
+
+<section class="section">
+ <div class="section-head"><h2>🔬 ทดลองปรับตัวแปรและสังเกตคลื่น</h2><p>เลือกกรณีทดลอง แล้วกดเล่นเพื่อดูคลื่นเคลื่อนที่</p></div>
+ <div class="lab">
+  <div class="panel">
+   <div class="panel-top"><h3>มุมมองด้านบน • ถาดคลื่น</h3><span class="live" id="runStatus">● กำลังจำลอง</span></div>
+   <div class="modebar"><button class="mode-btn active" id="modeNormal">กรณีที่ 1 · ตกกระทบตั้งฉาก</button><button class="mode-btn" id="modeOblique">กรณีที่ 2 · ตกกระทบเอียง</button></div>
+   <canvas id="topCanvas" class="simcanvas" width="900" height="500" aria-label="ภาพจำลองคลื่นน้ำมองจากด้านบน"></canvas>
+   <div class="canvas-caption"><div class="legend"><span><i class="dot" style="background:#167b9b"></i>น้ำลึก</span><span><i class="dot" style="background:#67c7ca"></i>น้ำตื้น (แผ่นกระจก)</span><span><i class="dot" style="background:#fff;border:1px solid #6c9eaa"></i>แนวหน้าคลื่น</span></div><span>ลูกศรแสดงทิศทางการเคลื่อนที่</span></div>
+   <div class="sidegrid">
+    <div class="sidebox"><h4>มุมมองด้านข้าง • ภาคตัดขวาง</h4><canvas id="sideCanvas" width="600" height="230"></canvas><p>แผ่นกระจกยกพื้นก้นถาด ทำให้บริเวณเหนือแผ่นกระจกมีความลึกน้ำน้อยลง</p></div>
+    <div class="sidebox"><h4>ภาพแนวหน้าคลื่นก่อนและหลังรอยต่อ</h4><canvas id="frontCanvas" width="600" height="230"></canvas><p>เมื่อเข้าสู่น้ำตื้น ระยะห่างระหว่างแนวหน้าคลื่นลดลง และกรณีตกกระทบเอียงทิศทางจะเบนเข้าหาเส้นปกติ</p></div>
+   </div>
+  </div>
+  <aside class="control-stack">
+   <div class="control-card">
+    <h3>⚙️ ปรับการทดลอง</h3>
+    <div class="control-row" id="angleControl"><div class="control-label"><label for="angle">มุมตกกระทบ (θᵢ)</label><output id="angleOut">0°</output></div><input class="range" type="range" id="angle" min="0" max="60" step="1" value="0"><div class="hint">วัดจากเส้นปกติของรอยต่อระหว่างน้ำลึกกับน้ำตื้น</div></div>
+    <div class="control-row"><div class="control-label"><label for="depth">ความลึกบริเวณน้ำตื้น</label><output id="depthOut">3.0 cm</output></div><input class="range" type="range" id="depth" min="2" max="7" step="0.5" value="3"><div class="hint">กำหนดน้ำลึกคงที่ 8.0 cm</div></div>
+    <div class="control-row"><div class="control-label"><label for="frequency">ความถี่ของแหล่งกำเนิดคลื่น</label><output id="freqOut">1.5 Hz</output></div><input class="range" type="range" id="frequency" min="0.5" max="3" step="0.1" value="1.5"><div class="hint">ใช้แหล่งกำเนิดเดียวกันทั้งสองบริเวณ</div></div>
+    <div class="btnrow"><button class="action-btn primary" id="playBtn">Ⅱ หยุดคลื่น</button><button class="action-btn soft" id="resetBtn">↺ เริ่มใหม่</button></div>
+   </div>
+   <div class="control-card">
+    <h3>📊 ค่าที่ได้จากการจำลอง</h3>
+    <div class="metrics">
+     <div class="metric"><div class="k">ความเร็วในน้ำลึก</div><div class="v" id="vDeep">0.60</div><div class="u">m/s</div></div>
+     <div class="metric"><div class="k">ความเร็วในน้ำตื้น</div><div class="v" id="vShallow">0.37</div><div class="u">m/s</div></div>
+     <div class="metric"><div class="k">ความยาวคลื่นในน้ำลึก</div><div class="v" id="lDeep">0.400</div><div class="u">m</div></div>
+     <div class="metric"><div class="k">ความยาวคลื่นในน้ำตื้น</div><div class="v" id="lShallow">0.245</div><div class="u">m</div></div>
+     <div class="metric"><div class="k">มุมตกกระทบ</div><div class="v" id="thetaIn">0°</div><div class="u">องศา</div></div>
+     <div class="metric"><div class="k">มุมหักเห</div><div class="v" id="thetaOut">0°</div><div class="u">องศา</div></div>
+    </div>
+    <div class="formula">ความสัมพันธ์ที่ใช้: <strong>v = fλ</strong> และ <strong>sin θᵢ / v₁ = sin θᵣ / v₂</strong><br>แบบจำลองใช้ v แปรผันตามรากที่สองของความลึกน้ำ (คลื่นน้ำตื้น)</div>
+   </div>
+   <div class="control-card">
+    <h3>💡 ลองสังเกต</h3>
+    <ul class="small-note" style="padding-left:18px;margin:0"><li>ระยะห่างระหว่างแนวหน้าคลื่นเปลี่ยนไปหรือไม่?</li><li>ความถี่ของคลื่นเปลี่ยนหรือไม่?</li><li>เมื่อเอียงรอยต่อ ทิศทางคลื่นเบนเข้าหาหรือออกจากเส้นปกติ?</li></ul>
+   </div>
+  </aside>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-head"><h2>📋 ตารางบันทึกผลการทดลอง</h2><p>กดบันทึกค่าจากการจำลอง หรือพิมพ์ผลที่สังเกตได้ด้วยตนเอง</p></div>
+ <div class="panel">
+  <div class="savebar"><button class="action-btn primary" id="saveBtn">＋ บันทึกค่ากรณีที่เลือก</button><button class="action-btn" id="clearBtn">ล้างข้อมูลในตาราง</button><button class="action-btn" id="csvBtn">ดาวน์โหลดตารางผล (.CSV)</button><span class="statusline" id="saveStatus">ยังไม่มีการบันทึกผล</span></div>
+  <div class="table-wrap"><table id="resultTable"><thead><tr><th rowspan="2">ที่</th><th rowspan="2">การจัดวางกระจก</th><th colspan="2">ความยาวคลื่น (λ)</th><th colspan="2">ทิศทางการเคลื่อนที่</th><th rowspan="2">สรุปการเปลี่ยนแปลงเมื่อผ่านรอยต่อ</th></tr><tr><th>ก่อนรอยต่อ<br>(น้ำลึก)</th><th>หลังรอยต่อ<br>(น้ำตื้น)</th><th>มุมตกกระทบ</th><th>มุมหักเห</th></tr></thead><tbody>
+   <tr data-row="1"><td>1</td><td>ขนานกับแนวหน้าคลื่น<br><span class="small-note">(ตกกระทบตั้งฉาก)</span></td><td><input class="table-input" id="r1ld" value="" placeholder="เช่น 0.400 m"></td><td><input class="table-input" id="r1ls" value="" placeholder="เช่น 0.245 m"></td><td><input class="table-input" id="r1ai" value="" placeholder="องศา"></td><td><input class="table-input" id="r1ar" value="" placeholder="องศา"></td><td><input class="table-input" id="r1note" value="" placeholder="บันทึกสิ่งที่สังเกต"></td></tr>
+   <tr data-row="2"><td>2</td><td>เอียงทำมุมกับแนวหน้าคลื่น</td><td><input class="table-input" id="r2ld" value="" placeholder="เช่น 0.400 m"></td><td><input class="table-input" id="r2ls" value="" placeholder="เช่น 0.245 m"></td><td><input class="table-input" id="r2ai" value="" placeholder="องศา"></td><td><input class="table-input" id="r2ar" value="" placeholder="องศา"></td><td><input class="table-input" id="r2note" value="" placeholder="บันทึกสิ่งที่สังเกต"></td></tr>
+  </tbody></table></div>
+  <p class="small-note">หมายเหตุ: ค่าความยาวคลื่นในตารางแสดงเป็นค่าจำลองเพื่อใช้เปรียบเทียบ นักเรียนสามารถวาดแนวหน้าคลื่นเพิ่มเติมลงในใบงานจริงได้</p>
+ </div>
+</section>
+
+<section class="section">
+ <div class="section-head"><h2>🧠 สรุปผลการทำกิจกรรม</h2><p>ตรวจสอบความเข้าใจจากสิ่งที่สังเกตได้</p></div>
+ <div class="summary-grid">
+  <article class="summary-card"><h3>สิ่งที่เกิดขึ้นเมื่อคลื่นเข้าสู่น้ำตื้น</h3><p id="summaryText">เมื่อคลื่นน้ำเคลื่อนที่จากน้ำลึกเข้าสู่น้ำตื้น ความเร็วและความยาวคลื่นจะลดลง ส่วนความถี่คงเดิม หากตกกระทบตั้งฉาก ทิศทางการเคลื่อนที่ไม่เปลี่ยน แต่ถ้าตกกระทบเอียง คลื่นจะหักเหเข้าหาเส้นปกติ</p></article>
+  <article class="summary-card"><h3>หลักการสำคัญ</h3><p>ความถี่คงที่เพราะมาจากแหล่งกำเนิดเดียวกัน เมื่อความเร็วลดลง ความยาวคลื่นจึงลดลงตามสมการ <strong>v = fλ</strong> และเมื่อความเร็วในตัวกลางเปลี่ยน ทิศทางการเคลื่อนที่ของคลื่นอาจเปลี่ยนตามกฎการหักเห</p></article>
+ </div>
+ <div class="question"><h3>คำถามท้ายกิจกรรม</h3><p style="font-size:13px;margin:0 0 8px">เมื่อคลื่นผิวน้ำเคลื่อนที่ผ่านรอยต่อระหว่างน้ำลึกและน้ำตื้น ความยาวคลื่นและความเร็วของคลื่นน้ำจะเปลี่ยนแปลงอย่างไร?</p><textarea id="answer" placeholder="ให้นักเรียนเขียนคำตอบจากผลการทดลอง..."></textarea><div class="btnrow" style="margin-top:8px"><button class="action-btn soft" id="checkBtn">ตรวจคำตอบเบื้องต้น</button><button class="action-btn" id="printBtn">พิมพ์ / บันทึกเป็น PDF</button></div><p id="feedback" class="small-note" aria-live="polite"></p></div>
+</section>
+<div class="footer">ห้องทดลองคลื่นน้ำ • สื่อประกอบการเรียนรู้ วิชาฟิสิกส์ ชั้นมัธยมศึกษาปีที่ 5<br>แบบจำลองเพื่อการเรียนรู้ ไม่ใช่การวัดค่าจากการทดลองจริง</div>
+</div>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const top=$('topCanvas'),ctx=top.getContext('2d'),side=$('sideCanvas'),sctx=side.getContext('2d'),front=$('frontCanvas'),fctx=front.getContext('2d');
+let running=true,elapsed=0,last=0,mode='normal',raf=0;
+const deepDepth=8,deepSpeed=.60,scale=170; // pixels per metre for wavelength drawing
+function params(){const hs=+$('depth').value, f=+$('frequency').value, ai=mode==='normal'?0:+$('angle').value;const ratio=Math.sqrt(hs/deepDepth),v2=deepSpeed*ratio,ld=deepSpeed/f,ls=v2/f,ar=Math.asin(Math.max(-1,Math.min(1,ratio*Math.sin(ai*Math.PI/180))))*180/Math.PI;return{hs,f,ai,v1:deepSpeed,v2,ld,ls,ar,ratio}}
+function update(){const p=params();$('angleOut').textContent=p.ai+'°';$('depthOut').textContent=p.hs.toFixed(1)+' cm';$('freqOut').textContent=p.f.toFixed(1)+' Hz';$('vDeep').textContent=p.v1.toFixed(2);$('vShallow').textContent=p.v2.toFixed(2);$('lDeep').textContent=p.ld.toFixed(3);$('lShallow').textContent=p.ls.toFixed(3);$('thetaIn').textContent=p.ai.toFixed(0)+'°';$('thetaOut').textContent=p.ar.toFixed(1)+'°';$('angle').disabled=mode==='normal';$('angleControl').style.opacity=mode==='normal'?'.48':'1';$('summaryText').textContent='เมื่อคลื่นน้ำเคลื่อนที่จากน้ำลึกเข้าสู่น้ำตื้น ความเร็วลดลงจาก '+p.v1.toFixed(2)+' เป็น '+p.v2.toFixed(2)+' m/s และความยาวคลื่นลดลงจาก '+p.ld.toFixed(3)+' เป็น '+p.ls.toFixed(3)+' m โดยความถี่คงเดิม '+(p.ai===0?'เมื่อคลื่นตกกระทบตั้งฉาก ทิศทางการเคลื่อนที่ไม่เปลี่ยน':'เมื่อคลื่นตกกระทบเอียง คลื่นจะหักเหเข้าหาเส้นปกติ');drawSide(p);drawFront(p);drawTop(p);}
+function clipHalf(poly,nx,ny,bx,by,keepPositive){const out=[];for(let i=0;i<poly.length;i++){const a=poly[i],b=poly[(i+1)%poly.length];const da=(a[0]-bx)*nx+(a[1]-by)*ny,db=(b[0]-bx)*nx+(b[1]-by)*ny;const ina=keepPositive?da>=0:da<=0,inb=keepPositive?db>=0:db<=0;if(ina)out.push(a);if(ina!==inb){const t=da/(da-db);out.push([a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])]);}}return out;}
+function polygonPath(c,poly){if(!poly.length)return;c.beginPath();c.moveTo(poly[0][0],poly[0][1]);for(let i=1;i<poly.length;i++)c.lineTo(poly[i][0],poly[i][1]);c.closePath();c.clip();}
+function line(c,x1,y1,x2,y2,color,width=1,dash=[]){c.beginPath();c.setLineDash(dash);c.moveTo(x1,y1);c.lineTo(x2,y2);c.strokeStyle=color;c.lineWidth=width;c.stroke();c.setLineDash([])}
+function arrow(c,x1,y1,x2,y2,color,label){const a=Math.atan2(y2-y1,x2-x1),h=12;c.strokeStyle=color;c.fillStyle=color;c.lineWidth=3;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();c.beginPath();c.moveTo(x2,y2);c.lineTo(x2-h*Math.cos(a-.45),y2-h*Math.sin(a-.45));c.lineTo(x2-h*Math.cos(a+.45),y2-h*Math.sin(a+.45));c.closePath();c.fill();if(label){c.font='bold 15px system-ui';c.fillText(label,(x1+x2)/2+7,(y1+y2)/2-8)}}
+function drawTop(p){const w=top.width,h=top.height,bx=w*.52,by=h*.52,phi=p.ai*Math.PI/180,nx=Math.cos(phi),ny=Math.sin(phi),tx=-ny,ty=nx;ctx.clearRect(0,0,w,h);ctx.fillStyle='#0d6685';ctx.fillRect(0,0,w,h);
+const rect=[[0,0],[w,0],[w,h],[0,h]],deep=clipHalf(rect,nx,ny,bx,by,false),shallow=clipHalf(rect,nx,ny,bx,by,true);
+ctx.save();polygonPath(ctx,shallow);ctx.fillStyle='#75d1cf';ctx.fillRect(0,0,w,h);ctx.restore();
+// soft grid/water texture
+for(let y=18;y<h;y+=28)line(ctx,0,y,w,y,'rgba(255,255,255,.055)',1);
+for(let x=20;x<w;x+=36)line(ctx,x,0,x,h,'rgba(255,255,255,.035)',1);
+// wavefronts, clipped independently in each medium
+const k1=[1,0],theta=p.ar*Math.PI/180,k2=[Math.cos(theta)*nx-Math.sin(theta)*tx,Math.cos(theta)*ny-Math.sin(theta)*ty];
+const t=elapsed,phase=p.f*t;const base=rect;
+function drawWaves(poly,k,lambda,color){ctx.save();polygonPath(ctx,poly);const spacing=lambda*scale,offset=p.v1*t*scale;for(let m=-20;m<24;m++){const d=(p.v1*t+m*p.ld)*scale;const x=bx+k[0]*d,y=by+k[1]*d;line(ctx,x-k[1]*1200,y+k[0]*1200,x+k[1]*1200,y-k[0]*1200,color,2.4);}ctx.restore();}
+// Use phase coordinate f*t so both regions remain phase-matched at boundary.
+function waves(poly,k,lambda,v,color){ctx.save();polygonPath(ctx,poly);for(let m=-24;m<30;m++){const d=(v*t+m*lambda)*scale,x=bx+k[0]*d,y=by+k[1]*d;line(ctx,x-k[1]*1300,y+k[0]*1300,x+k[1]*1300,y-k[0]*1300,color,2.5);}ctx.restore();}
+waves(deep,k1,p.ld,p.v1,'rgba(236,253,255,.94)');waves(shallow,k2,p.ls,p.v2,'rgba(255,255,255,.98)');
+// Boundary and labels
+const extent=1000;line(ctx,bx-tx*extent,by-ty*extent,bx+tx*extent,by+ty*extent,'#f6ffff',5);line(ctx,bx-tx*extent,by-ty*extent,bx+tx*extent,by+ty*extent,'rgba(5,63,77,.6)',1,[8,7]);
+ctx.font='bold 19px system-ui';ctx.fillStyle='rgba(255,255,255,.96)';ctx.fillText('น้ำลึก',Math.max(22,bx-nx*205-25),Math.max(28,Math.min(h-20,by-ny*205)));ctx.fillStyle='#07576a';ctx.fillText('น้ำตื้น',Math.max(22,Math.min(w-100,bx+nx*205-20)),Math.max(28,Math.min(h-20,by+ny*205)));
+// Normal, incident and refracted direction arrows
+line(ctx,bx-nx*115,by-ny*115,bx+nx*115,by+ny*115,'rgba(255,247,191,.95)',2,[6,5]);ctx.font='12px system-ui';ctx.fillStyle='#fff7bf';ctx.fillText('เส้นปกติ',bx+nx*90+7,by+ny*90-7);
+arrow(ctx,bx-175,by+4,bx-68,by+4,'#fff0ad','ทิศคลื่นตกกระทบ');arrow(ctx,bx+12,by+4,bx+125*k2[0],by+4+125*k2[1],'#075a70','');
+// draw refracted arrow correctly with vector endpoint
+arrow(ctx,bx+8,by+8,bx+8+110*k2[0],by+8+110*k2[1],'#064e64','ทิศคลื่นหักเห');
+ctx.fillStyle='#fff';ctx.font='12px system-ui';ctx.fillText('รอยต่อน้ำลึก–น้ำตื้น',bx+12,by-15);
+// small angle annotation
+ctx.fillStyle='rgba(255,255,255,.92)';ctx.font='bold 13px system-ui';ctx.fillText('θᵢ '+p.ai.toFixed(0)+'°',bx-105,by-35);ctx.fillText('θᵣ '+p.ar.toFixed(1)+'°',bx+28,by+65);
+}
+function drawSide(p){const w=side.width,h=side.height;sctx.clearRect(0,0,w,h);sctx.fillStyle='#f2f8f9';sctx.fillRect(0,0,w,h);const surface=65,deepBottom=190,plateTop=surface+((deepBottom-surface)*(1-p.hs/deepDepth));
+// water column
+sctx.fillStyle='#8bd8e0';sctx.fillRect(18,surface,w-36,deepBottom-surface);sctx.fillStyle='rgba(18,118,151,.16)';sctx.fillRect(18,surface,w*.49-18,deepBottom-surface);
+sctx.fillStyle='#c9a66d';sctx.fillRect(w*.51,surface+8,w*.45,deepBottom-surface-8);sctx.fillStyle='#9c7744';sctx.fillRect(w*.51,plateTop,w*.45,deepBottom-plateTop);
+// bottom and top
+line(sctx,18,surface,w-18,surface,'#168ba0',3);line(sctx,18,deepBottom,w-18,deepBottom,'#765b3a',4);line(sctx,w*.51,plateTop,w*.96,plateTop,'#6e5738',4);
+// wavefront marks
+for(let x=40;x<w*.49;x+=Math.max(20,p.ld*scale*.48))line(sctx,x,surface+14,x,deepBottom-8,'rgba(255,255,255,.9)',2);
+for(let x=w*.54;x<w*.95;x+=Math.max(14,p.ls*scale*.48))line(sctx,x,surface+14,x,plateTop-5,'rgba(255,255,255,.95)',2);
+sctx.fillStyle='#234b5b';sctx.font='bold 15px system-ui';sctx.fillText('น้ำลึก',45,35);sctx.fillText('น้ำตื้น',w*.72,35);sctx.font='12px system-ui';sctx.fillText('แผ่นกระจก',w*.68,plateTop+22);sctx.fillText('ผิวน้ำ',w-85,surface-10);sctx.fillStyle='#607786';sctx.fillText('ความลึก 8 cm',28,deepBottom+22);sctx.fillText('ความลึก '+p.hs.toFixed(1)+' cm',w*.68,deepBottom+22);
+}
+function drawFront(p){const w=front.width,h=front.height,bx=w*.5,by=h*.52,phi=p.ai*Math.PI/180,nx=Math.cos(phi),ny=Math.sin(phi),tx=-ny,ty=nx,theta=p.ar*Math.PI/180,k2=[Math.cos(theta)*nx-Math.sin(theta)*tx,Math.cos(theta)*ny-Math.sin(theta)*ty];fctx.clearRect(0,0,w,h);fctx.fillStyle='#167b9b';fctx.fillRect(0,0,w,h);const rect=[[0,0],[w,0],[w,h],[0,h]],deep=clipHalf(rect,nx,ny,bx,by,false),shallow=clipHalf(rect,nx,ny,bx,by,true);fctx.save();polygonPath(fctx,shallow);fctx.fillStyle='#8bd8d9';fctx.fillRect(0,0,w,h);fctx.restore();
+// wavefronts are perpendicular to the propagation direction; spacing is proportional to wavelength
+function frontWaves(poly,k,lambda,color){fctx.save();polygonPath(fctx,poly);for(let m=-12;m<=12;m++){const d=m*lambda*88,x=bx+k[0]*d,y=by+k[1]*d;line(fctx,x-k[1]*520,y+k[0]*520,x+k[1]*520,y-k[0]*520,color,2.5)}fctx.restore()}
+frontWaves(deep,[1,0],p.ld,'rgba(245,255,255,.96)');frontWaves(shallow,k2,p.ls,'rgba(255,255,255,.98)');line(fctx,bx-tx*500,by-ty*500,bx+tx*500,by+ty*500,'#315f6a',3);line(fctx,bx-nx*58,by-ny*58,bx+nx*58,by+ny*58,'#fff1b4',1.7,[5,4]);
+fctx.fillStyle='rgba(255,255,255,.96)';fctx.font='bold 15px system-ui';fctx.fillText('น้ำลึก',Math.max(12,bx-nx*140-20),Math.max(22,Math.min(h-18,by-ny*140)));fctx.fillStyle='#07576a';fctx.fillText('น้ำตื้น',Math.max(12,Math.min(w-92,bx+nx*140-18)),Math.max(22,Math.min(h-18,by+ny*140)));fctx.font='11px system-ui';fctx.fillStyle='#355b68';fctx.fillText('เส้นปกติ',bx+nx*48+5,by+ny*48-5)}
+function setMode(m){mode=m;$('modeNormal').classList.toggle('active',m==='normal');$('modeOblique').classList.toggle('active',m==='oblique');if(m==='normal')$('angle').value=0;else if(+$('angle').value===0)$('angle').value=35;update();}
+$('modeNormal').addEventListener('click',()=>setMode('normal'));$('modeOblique').addEventListener('click',()=>setMode('oblique'));
+['angle','depth','frequency'].forEach(id=>$(id).addEventListener('input',update));
+$('playBtn').addEventListener('click',()=>{running=!running;$('playBtn').textContent=running?'Ⅱ หยุดคลื่น':'▶ เล่นคลื่น';$('runStatus').textContent=running?'● กำลังจำลอง':'Ⅱ หยุดชั่วคราว';if(running){last=0;raf=requestAnimationFrame(loop)}});
+$('resetBtn').addEventListener('click',()=>{elapsed=0;drawTop(params())});
+function loop(ts){if(!running)return;if(!last)last=ts;const dt=Math.min((ts-last)/1000,.05);last=ts;elapsed+=dt;drawTop(params());raf=requestAnimationFrame(loop)}
+function put(row,key,val){$(row+key).value=val}
+$('saveBtn').addEventListener('click',()=>{const p=params(),r=mode==='normal'?'r1':'r2';put(r,'ld',p.ld.toFixed(3)+' m');put(r,'ls',p.ls.toFixed(3)+' m');put(r,'ai',p.ai.toFixed(0)+'°');put(r,'ar',p.ar.toFixed(1)+'°');put(r,'note',mode==='normal'?'ความยาวคลื่นลดลง ทิศทางไม่เปลี่ยน':'ความยาวคลื่นลดลง คลื่นเบนเข้าหาเส้นปกติ');$('saveStatus').textContent='บันทึกค่ากรณีที่ '+(mode==='normal'?'1':'2')+' แล้ว';});
+$('clearBtn').addEventListener('click',()=>{['r1ld','r1ls','r1ai','r1ar','r1note','r2ld','r2ls','r2ai','r2ar','r2note'].forEach(id=>$(id).value='');$('saveStatus').textContent='ล้างข้อมูลในตารางแล้ว'});
+$('csvBtn').addEventListener('click',()=>{const rows=[['ที่','การจัดวางกระจก','ความยาวคลื่นน้ำลึก','ความยาวคลื่นน้ำตื้น','มุมตกกระทบ','มุมหักเห','สรุปผล'],['1','ขนานกับแนวหน้าคลื่น',...['ld','ls','ai','ar','note'].map(k=>$('r1'+k).value)],['2','เอียงทำมุมกับแนวหน้าคลื่น',...['ld','ls','ai','ar','note'].map(k=>$('r2'+k).value)]];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replaceAll('"','""')+'"').join(',')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8;'}));a.download='ตารางบันทึกผล_การหักเหของคลื่น.csv';a.click();URL.revokeObjectURL(a.href)});
+$('checkBtn').addEventListener('click',()=>{const a=$('answer').value.trim();if(!a){$('feedback').textContent='กรุณาเขียนคำตอบก่อนค่ะ';return}const hasWave=/ความยาวคลื่น|คลื่น/.test(a),hasSpeed=/ความเร็ว|ช้าลง|ลดลง/.test(a),hasDecrease=/ลดลง|สั้นลง|น้อยลง/.test(a);$('feedback').textContent=hasWave&&hasSpeed&&hasDecrease?'คำตอบมีประเด็นสำคัญแล้ว: เมื่อลงสู่น้ำตื้น ความเร็วและความยาวคลื่นลดลง โดยความถี่คงที่ ลองตรวจว่าระบุความถี่คงที่ด้วยหรือยัง':'ลองเพิ่มเติมว่า เมื่อคลื่นเข้าสู่น้ำตื้น ความเร็วและความยาวคลื่นลดลง ส่วนความถี่คงที่'});
+$('printBtn').addEventListener('click',()=>window.print());
+update();raf=requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
